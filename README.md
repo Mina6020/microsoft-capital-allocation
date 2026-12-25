@@ -35,3 +35,13 @@ The strongest counterargument is that new capacity can improve utilization and l
 
 ## Sources
 [Microsoft FY2025 annual report](https://www.microsoft.com/investor/reports/ar25/index.html) — consolidated statements, segment results and leases. Figures are in US dollars. Calculations are derived from reported figures. This is an educational research exercise.
+
+## Research interpretation
+
+**Working view.** The key question is whether cloud utilization catches up with investment in capacity.
+
+**Evidence and calculation.** FY2025 cash additions to property and equipment rose about 45% versus roughly 15% revenue growth. At an assumed 22 times operating income, a 10% earnings decline reduces implied EV from 2,827.6bn to 2,544.9bn.
+
+**Counterargument.** Capacity built ahead of demand may improve unit economics later, while cash additions omit some lease commitments.
+
+**Decision and monitoring.** Reassess if cloud growth slows while capital additions and depreciation keep rising.
