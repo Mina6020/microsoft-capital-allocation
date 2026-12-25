@@ -1,5 +1,14 @@
 # Microsoft | Investment research memorandum
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+FY2025 operating income times assumed EV/EBIT multiples. Historical inputs are documented in the memo.
+
+[Calculation code](analysis.py)
+
+
 **Research date** December 2026 · **Financial base** FY2025, June year end · **Status** Historical analysis, update FY2026 before making a current valuation judgment.
 
 ## Investment question
